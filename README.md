@@ -1,2 +1,2 @@
 # JoHook
-Official JoHook Github R.ep.
+Official JoHook Github Repository.
